@@ -1,21 +1,21 @@
 # Best-Seller
 
-Best-Seller est un projet d’application de comparaison des prix entre magasins. Il vise à aider les habitants de la région d’Ottawa, en particulier d’Orléans et de Gatineau, à repérer les meilleures options d’achat près de chez eux.
+Best-Seller is a price-comparison app project. It aims to help people in the Ottawa area, especially Orléans and Gatineau, find the best nearby shopping options.
 
-## Fonctionnalités prévues
+## Planned Features
 
-- Comparer les prix d’un produit entre différents magasins.
-- Trouver les offres disponibles dans la région sélectionnée.
-- Repérer les options les plus avantageuses pour ses achats.
+- Compare a product's prices across different stores.
+- Find deals available in a selected area.
+- Identify the best-value shopping options.
 
 ## Technologies
 
-Le projet est organisé autour d’un backend Python, d’une interface web en HTML, CSS et JavaScript, et d’un dossier de données CSV.
+The project is organized around a Python backend, a web interface built with HTML, CSS, and JavaScript, and a folder for CSV data.
 
-## Installation et lancement
+## Installation and Running
 
-L’application n’est pas encore exécutable : les fichiers du backend et de l’interface sont actuellement des espaces réservés. Les instructions d’installation et de lancement seront ajoutées lorsque le prototype fonctionnel sera prêt.
+The application is not yet runnable: the backend and interface files are currently placeholders. Installation and run instructions will be added when a working prototype is ready.
 
-## État du projet
+## Project Status
 
-En développement. La disponibilité et la mise à jour des prix dépendront des sources de données qui seront intégrées.
+In development. Price availability and updates will depend on the data sources that are integrated.
